@@ -1,6 +1,6 @@
 # YouTube Trending Videos Analysis (India)
 
-Analysis of trending YouTube videos in India using Python (pandas, matplotlib).
+Analysis of trending YouTube videos in India using Python, Excel and Power BI.
 
 ## Dataset
 - Source: [Trending YouTube Video Statistics (Kaggle)](https://www.kaggle.com/datasets/datasnaek/youtube-new), file `INvideos.csv`
@@ -21,8 +21,19 @@ Analysis of trending YouTube videos in India using Python (pandas, matplotlib).
 ## Chart
 ![Trending Videos by Category](trending_by_category.png)
 
+## Excel Analysis
+- Built a pivot table of video count and average views by category (`YouTube_Trending_Analysis.xlsx`)
+- Added a combo chart: video count (columns) and average views (line)
+
+## Power BI Dashboard
+- Built with DAX measures: Total Videos, Average Views and Like Rate (total likes ÷ total views)
+- Includes KPI cards, a videos-by-category bar chart, a like-rate chart and a category slicer
+- File: `YouTube_Trending_Dashboard.pbix`
+
+![Dashboard](dashboard.png.png)
+
 ## Tools
-Python, pandas, matplotlib, Google Colab
+Python, pandas, matplotlib, Excel, Power BI, Google Colab
 
 ## Files
 - `Youtubeanalysis.ipynb`: full analysis notebook
