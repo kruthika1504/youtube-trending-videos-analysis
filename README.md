@@ -38,3 +38,5 @@ Python, pandas, matplotlib, Excel, Power BI, Google Colab
 ## Files
 - `Youtubeanalysis.ipynb`: full analysis notebook
 - `trending_by_category.png`: chart of trending videos by category
+- `YouTube_Trending_Analysis.xlsx`: Excel pivot table and chart
+- `YouTube_Trending_Dashboard.pbix`: Power BI dashboard
